@@ -1,0 +1,215 @@
+/* Import the Yeseva One font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap');
+
+body {
+  font-family: 'Yeseva One', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  color: #333;
+}
+
+header {
+  background-color: #7AAAAE; /* your chosen colour */
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+    font-size: 3rem;
+    margin: 0;}
+
+
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #f1f1f1;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #7AAAAE; /* your chosen colour */
+  color: #fff;
+}
+
+.menu {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.menu h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.menu-section h3 {
+  font-size: 1.8rem;
+  color: #7AAAAE; /* highlight your brand colour */
+  margin-bottom: 10px;
+}
+
+.menu-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-section li {
+  font-size: 1.2rem;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+.menu {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.menu h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.menu-section h3 {
+  font-size: 1.8rem;
+  color: #7AAAAE; /* highlight your brand colour */
+  margin-bottom: 10px;
+}
+
+.menu-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-section li {
+  font-size: 1.2rem;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+.booking {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.booking h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-family: 'Yeseva One', serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background-color: #7AAAAE;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #679397;
+}
+
+.contact {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  margin-bottom: 30px;
+  background-color: #f1f1f1;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+.contact form input,
+.contact form textarea,
+.contact form button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-family: 'Yeseva One', serif;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact form button {
+  background-color: #7AAAAE;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.contact form button:hover {
+  background-color: #679397;
+}
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+}
+main h2,
+main p {
+  text-align: center;
+}
+body {
+  user-select: none; /* prevents highlighting/cursor effect */
+}
+
+p, h1, h2, h3, a {
+  user-select: text; /* allow selection if you want text to be copyable */
+}
+iframe {
+  pointer-events: auto; /* allows interacting with the form */
+}
+
+body, header, main, nav {
+  user-select: none; /* stops text highlight elsewhere */
+}
+body, h1, h2, p, a {
+  cursor: default;
+}
